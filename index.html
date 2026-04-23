@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RevoTap - Więcej opinii Google dla Twojej restauracji</title>
+  <meta name="description" content="RevoTap zamienia każdy stolik w źródło opinii Google. Zbieraj więcej opinii bez proszenia klientów.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="currentColor"/>
+          <path d="M8 16c0-4.4 3.6-8 8-8M8 20c0-2.2 1.8-4 4-4M12 20a4 4 0 0 1 4-4M6 24a12 12 0 0 1 12-12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>RevoTap</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#demo">Demo & Korzyści</a></li>
+        <li><a href="#jak-dziala">Jak działa</a></li>
+        <li><a href="#oferta">Oferta</a></li>
+        <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#demo">Demo & Korzyści</a>
+      <a href="#jak-dziala">Jak działa</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#contact">Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1>
+            Zbieraj więcej opinii.
+            <span class="gradient-text"><br>Bez proszenia klientów.</span>
+          </h1>
+          <p>RevoTap zamienia każdy stolik w źródło opinii Google.</p>
+          <a href="#demo" class="btn btn-primary btn-lg">
+            Zobacz demo
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="nfc-waves">
+            <div class="wave wave-1"></div>
+            <div class="wave wave-2"></div>
+            <div class="wave wave-3"></div>
+          </div>
+          
+          <div class="phone-mockup">
+            <div class="phone-frame">
+              <div class="phone-bezel">
+                <div class="phone-screen">
+                  <div class="phone-notch"></div>
+                  <div class="phone-status">
+                    <span class="status-time">12:45</span>
+                    <div class="status-icons">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h2V7h-2v13zm4 0h2V4h-2v16zm4 0h2v-8h-2v8zm4 0h2V9h-2v11zm4 0h2V4h-2v16z"/></svg>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+                      <svg width="16" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><rect x="20" y="9" width="2" height="6" rx="1"/><rect x="4" y="8" width="12" height="8" rx="1"/></svg>
+                    </div>
+                  </div>
+                  <div class="phone-content">
+                    <div class="google-review-card">
+                      <div class="google-icon">G</div>
+                      <p>Oceń restaurację</p>
+                      <div class="stars">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="phone-home-indicator"></div>
+                </div>
+              </div>
+            </div>
+            <div class="phone-btn-left-1"></div>
+            <div class="phone-btn-left-2"></div>
+            <div class="phone-btn-right"></div>
+          </div>
+          
+          <div class="floating-nfc-card">
+            <svg class="nfc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 8.5a6 6 0 0 1 6-6M6 12a2 2 0 0 1 2-2M8 12a4 4 0 0 1 4-4M4 16.5a10 10 0 0 1 10-10" stroke-linecap="round"/>
+              <circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>RevoTap</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo & Benefits Combined Section -->
+  <section id="demo" class="section demo-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Interaktywne demo</span>
+        <h2>Sprawdź jak to działa</h2>
+        <p>Animacja uruchomi się automatycznie lub kliknij przycisk aby powtórzyć</p>
+      </div>
+      
+      <div class="demo-benefits-layout" id="demoContainer">
+        <!-- Phone Demo -->
+        <div class="demo-phone-wrapper">
+          <div class="phone-mockup demo-phone">
+            <div class="phone-frame">
+              <div class="phone-bezel">
+                <div class="phone-screen">
+                  <div class="phone-notch"></div>
+                  <div class="phone-status">
+                    <span class="status-time">12:45</span>
+                    <div class="status-icons">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h2V7h-2v13zm4 0h2V4h-2v16zm4 0h2v-8h-2v8zm4 0h2V9h-2v11zm4 0h2V4h-2v16z"/></svg>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+                      <svg width="16" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><rect x="20" y="9" width="2" height="6" rx="1"/><rect x="4" y="8" width="12" height="8" rx="1"/></svg>
+                    </div>
+                  </div>
+                  <div class="phone-content demo-content" id="demoContent">
+                    <!-- Demo states will be injected here -->
+                  </div>
+                  <div class="phone-home-indicator"></div>
+                </div>
+              </div>
+            </div>
+            <div class="phone-btn-left-1"></div>
+            <div class="phone-btn-left-2"></div>
+            <div class="phone-btn-right"></div>
+          </div>
+
+          <div class="demo-controls" id="demoControls">
+            <button class="btn btn-primary btn-lg" id="demoBtn">
+              <svg class="nfc-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M6 8.5a6 6 0 0 1 6-6M6 12a2 2 0 0 1 2-2M8 12a4 4 0 0 1 4-4M4 16.5a10 10 0 0 1 10-10" stroke-linecap="round"/>
+                <circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/>
+              </svg>
+              <span>Zasymuluj skan NFC</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Benefits -->
+        <div class="benefits-side" id="korzysci">
+          <div class="benefits-side-header">
+            <span class="badge">Korzyści</span>
+            <h3>Dlaczego RevoTap?</h3>
+          </div>
+          
+          <div class="benefits-list">
+            <div class="benefit-card-compact" data-delay="0">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <h4>Więcej opinii</h4>
+                <p>Automatycznie zbieraj opinie bez angażowania obsługi.</p>
+              </div>
+            </div>
+            
+            <div class="benefit-card-compact" data-delay="100">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <h4>Więcej zaufania</h4>
+                <p>Wyższa ocena na Google = więcej zaufania klientów.</p>
+              </div>
+            </div>
+            
+            <div class="benefit-card-compact" data-delay="200">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <h4>Więcej klientów</h4>
+                <p>Pozytywne opinie przyciągają nowych gości.</p>
+              </div>
+            </div>
+            
+            <div class="benefit-card-compact" data-delay="300">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="22" y1="12" x2="18" y2="12"></line>
+                  <line x1="6" y1="12" x2="2" y2="12"></line>
+                  <line x1="12" y1="6" x2="12" y2="2"></line>
+                  <line x1="12" y1="22" x2="12" y2="18"></line>
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <h4>Zero wysiłku</h4>
+                <p>System działa automatycznie, bez proszenia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="jak-dziala" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-light">Proces</span>
+        <h2 class="text-white">Jak to działa?</h2>
+        <p class="text-white-muted">Trzy proste kroki do większej liczby opinii</p>
+      </div>
+      
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+              <line x1="12" y1="18" x2="12.01" y2="18"></line>
+            </svg>
+          </div>
+          <span class="step-number">Krok 1</span>
+          <h3>Telefon</h3>
+          <p>Klient przykłada telefon do naklejki na stoliku</p>
+        </div>
+        
+        <div class="step-card">
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+              <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+              <line x1="12" y1="20" x2="12.01" y2="20"></line>
+            </svg>
+          </div>
+          <span class="step-number">Krok 2</span>
+          <h3>NFC</h3>
+          <p>Technologia NFC przekierowuje automatycznie</p>
+        </div>
+        
+        <div class="step-card">
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <span class="step-number">Krok 3</span>
+          <h3>Google Opinie</h3>
+          <p>Klient zostaje przekierowany do wystawiania opinii</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer Section -->
+  <section id="oferta" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Oferta</span>
+        <h2>Co otrzymujesz?</h2>
+      </div>
+      
+      <div class="offer-grid">
+        <div class="offer-card offer-card-main">
+          <span class="offer-badge">Podstawowy pakiet</span>
+          <div class="offer-icon">
+            <svg class="nfc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 8.5a6 6 0 0 1 6-6M6 12a2 2 0 0 1 2-2M8 12a4 4 0 0 1 4-4M4 16.5a10 10 0 0 1 10-10" stroke-linecap="round"/>
+              <circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <h3>Naklejki NFC RevoTap</h3>
+          <p>Eleganckie naklejki NFC z Twoim logo, gotowe do naklejenia na stoliki.</p>
+          <ul class="offer-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Trwałe i wodoodporne
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Personalizowany design
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Łatwa instalacja
+            </li>
+          </ul>
+        </div>
+        
+        <div class="offer-card">
+          <div class="offer-icon offer-icon-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3>Panel statystyk</h3>
+          <p>Śledź skuteczność w czasie rzeczywistym - ile skanów, ile opinii.</p>
+        </div>
+        
+        <div class="offer-card">
+          <div class="offer-icon offer-icon-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+          <h3>Strona internetowa</h3>
+          <p>Opcjonalna strona z menu i informacjami o lokalu.</p>
+          <span class="offer-optional">Opcjonalnie</span>
+        </div>
+        
+        <div class="offer-card">
+          <div class="offer-icon offer-icon-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+          </div>
+          <h3>Zdjęcia profesjonalne</h3>
+          <p>Sesja fotograficzna lokalu i potraw do wykorzystania w marketingu.</p>
+          <span class="offer-optional">Opcjonalnie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section cta-section">
+    <div class="cta-pattern"></div>
+    <div class="container">
+      <div class="cta-content">
+        <h2>Sprawdź, ile opinii możesz zyskać</h2>
+        <p>Umów się na bezpłatną rozmowę i zobacz, jak RevoTap może pomóc Twojej restauracji.</p>
+        <a href="#contact" class="btn btn-white btn-lg">
+          Umów rozmowę
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="badge">Kontakt</span>
+          <h2>Porozmawiajmy o Twoim biznesie</h2>
+          <p>Umów się na bezpłatną konsultację i dowiedz się, jak możemy pomóc zwiększyć liczbę opinii w Twojej restauracji.</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:kontakt@revotap.pl">kontakt@revotap.pl</a>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Telefon</span>
+                <a href="tel:+48123456789">+48 123 456 789</a>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Adres</span>
+                <span>Warszawa, Polska</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Imię i nazwisko</label>
+                <input type="text" id="name" required placeholder="Jan Kowalski">
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required placeholder="jan@restauracja.pl">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="restaurant">Nazwa restauracji</label>
+              <input type="text" id="restaurant" placeholder="Restauracja XYZ">
+            </div>
+            <div class="form-group">
+              <label for="message">Wiadomość</label>
+              <textarea id="message" rows="4" placeholder="Napisz do nas..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full" id="submitBtn">
+              <span class="btn-text">Wyślij wiadomość</span>
+              <span class="btn-loading">
+                <span class="spinner"></span>
+                Wysyłanie...
+              </span>
+              <span class="btn-success">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Wysłano!
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#" class="logo logo-light">
+          <svg class="logo-icon" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="currentColor"/>
+            <path d="M8 16c0-4.4 3.6-8 8-8M8 20c0-2.2 1.8-4 4-4M12 20a4 4 0 0 1 4-4M6 24a12 12 0 0 1 12-12" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>RevoTap</span>
+        </a>
+        <nav class="footer-nav">
+          <a href="#demo">Demo</a>
+          <a href="#korzysci">Korzyści</a>
+          <a href="#jak-dziala">Jak działa</a>
+          <a href="#oferta">Oferta</a>
+          <a href="#contact">Kontakt</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 RevoTap. Wszystkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
